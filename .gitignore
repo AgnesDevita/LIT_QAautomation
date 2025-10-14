@@ -1,7 +1,17 @@
-.DS_Store
-node_modules/
-*.log
+# === Java build ===
+/target/
+/build/
+/out/
+
+# === IDE ===
+.vscode/
 .idea/
-out/
 *.iml
-*.class
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === Logs & temp ===
+*.log
+*.tmp
